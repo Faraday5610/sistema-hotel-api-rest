@@ -1,0 +1,26 @@
+package br.edu.unespar.hotel.model;
+
+public enum Tipo {
+    SIMPLES,
+    DUPLO(2),
+    SUITE(4),
+    COBERTURA(2),
+    SUPER_PREMIUM(4);
+
+    private int capacidade;
+
+    Tipo(int capacidade) {
+        this.capacidade = capacidade;
+    }
+
+    Tipo() {
+    }
+
+    public int getCapacidade() {
+        return capacidade;
+    }
+
+    public void setCapacidade(int capacidade) {
+        this.capacidade = capacidade;
+    }
+}
